@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Context-Aware Trajectory Prediction & Collision Detection (NAS‑Optimized LSTM)"
+authors:
+  - family-names: "Govindhan"
+    given-names: "Anu"
+date-released: "2025-05-31"
+version: "1.0.0"
+license: "MIT"
+message: "If you use this repository, please cite it as below."

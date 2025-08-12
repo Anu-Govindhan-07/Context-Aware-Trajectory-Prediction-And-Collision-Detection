@@ -1,0 +1,13 @@
+jupyter
+keras-tuner
+lime
+matplotlib
+numpy
+pandas
+pyproj
+scikit-learn
+scipy
+seaborn
+shap
+tensorflow
+tqdm
